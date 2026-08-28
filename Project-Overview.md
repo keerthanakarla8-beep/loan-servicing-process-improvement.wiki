@@ -66,4 +66,4 @@ The project demonstrates Business Analyst activities across:
 
 The repository is organized according to the major stages of the Business Analysis lifecycle.
 
-This structure allows recruiters and hiring managers to review individual deliverables and understand how requirements progress from business needs through solution validation.
+
